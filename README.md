@@ -1,3 +1,10 @@
+# You can test the project on this website 
+link - https://hiring.tealindia.in/assessments/data-engineer-task-1/search.html
+
+## before running the scraper.py file make sure to run this code 
+ $env:PORTAL_ACCESS_TOKEN="YOUR_TOKEN"
+
+
 # Public Tender Data Scraper
 
 A Python-based data scraper developed for a Data Engineering assessment. The scraper interacts with a web application's backend API, handles authenticated sessions, paginated results, transient server failures, and exports the collected tender data into a CSV file.
