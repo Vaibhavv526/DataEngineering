@@ -3,6 +3,7 @@ link - https://hiring.tealindia.in/assessments/data-engineer-task-1/search.html
 
 ## before running the scraper.py file make sure to run this code 
  $env:PORTAL_ACCESS_TOKEN="YOUR_TOKEN"
+ and the token is present inside network -> ticker -> Cookies
 
 
 # Public Tender Data Scraper
